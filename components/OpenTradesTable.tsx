@@ -1,8 +1,8 @@
 "use client";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
-import { fmt } from "@/lib/utils";
-import { Trade, SlaveInfo } from "@/lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { Badge } from "./ui/Badge";
+import { fmt } from "../lib/utils";
+import { Trade, SlaveInfo } from "../lib/useSocket";
 
 interface Props {
   trades: Trade[];

@@ -1,5 +1,5 @@
 "use client";
-import { Card } from "@/components/ui/Card";
+import { Card } from "./ui/Card";
 
 interface Stat {
   label: string;

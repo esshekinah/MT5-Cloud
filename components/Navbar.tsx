@@ -1,5 +1,5 @@
 "use client";
-import { StatusDot } from "@/components/ui/StatusDot";
+import { StatusDot } from "./ui/StatusDot";
 
 export function Navbar({ connected }: { connected: boolean }) {
   return (

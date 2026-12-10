@@ -1,8 +1,8 @@
 "use client";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
-import { fmt, timeAgo } from "@/lib/utils";
-import { Trade } from "@/lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { Badge } from "./ui/Badge";
+import { fmt, timeAgo } from "../lib/utils";
+import { Trade } from "../lib/useSocket";
 
 export function TradeHistory({ trades }: { trades: Trade[] }) {
   return (

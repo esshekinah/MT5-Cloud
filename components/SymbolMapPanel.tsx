@@ -1,9 +1,9 @@
 "use client";
 import { useState, useRef } from "react";
-import { SlaveInfo, SymbolMaps } from "@/lib/useSocket";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
-import { cn } from "@/lib/utils";
+import { SlaveInfo, SymbolMaps } from "../lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { Badge } from "./ui/Badge";
+import { cn } from "../lib/utils";
 
 interface Props {
   slaves:          SlaveInfo[];

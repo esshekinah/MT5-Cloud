@@ -1,7 +1,7 @@
 "use client";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { formatTime } from "@/lib/utils";
-import { HeartbeatEvent } from "@/lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { formatTime } from "../lib/utils";
+import { HeartbeatEvent } from "../lib/useSocket";
 
 export function HeartbeatTicker({ events }: { events: HeartbeatEvent[] }) {
   return (

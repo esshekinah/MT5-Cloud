@@ -1,7 +1,7 @@
 "use client";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
-import { AckEvent } from "@/lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { Badge } from "./ui/Badge";
+import { AckEvent } from "../lib/useSocket";
 
 export function AckLog({ events }: { events: AckEvent[] }) {
   const typeLabel: Record<string, string> = {

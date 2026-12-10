@@ -1,9 +1,9 @@
 "use client";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
-import { StatusDot } from "@/components/ui/StatusDot";
-import { timeAgo } from "@/lib/utils";
-import { MasterInfo, SlaveInfo } from "@/lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { Badge } from "./ui/Badge";
+import { StatusDot } from "./ui/StatusDot";
+import { timeAgo } from "../lib/utils";
+import { MasterInfo, SlaveInfo } from "../lib/useSocket";
 
 interface Props {
   masters: MasterInfo[];

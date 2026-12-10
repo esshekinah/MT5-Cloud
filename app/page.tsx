@@ -1,15 +1,15 @@
 "use client";
 
-import { useSocket } from "@/lib/useSocket";
-import { Navbar }            from "@/components/Navbar";
-import { StatsStrip }        from "@/components/StatsStrip";
-import { ConnectionsPanel }  from "@/components/ConnectionsPanel";
-import { CopyFiltersPanel }  from "@/components/CopyFiltersPanel";
-import { SymbolMapPanel }    from "@/components/SymbolMapPanel";
-import { OpenTradesTable }   from "@/components/OpenTradesTable";
-import { TradeHistory }      from "@/components/TradeHistory";
-import { AckLog }            from "@/components/AckLog";
-import { HeartbeatTicker }   from "@/components/HeartbeatTicker";
+import { useSocket }         from "../lib/useSocket";
+import { Navbar }            from "../components/Navbar";
+import { StatsStrip }        from "../components/StatsStrip";
+import { ConnectionsPanel }  from "../components/ConnectionsPanel";
+import { CopyFiltersPanel }  from "../components/CopyFiltersPanel";
+import { SymbolMapPanel }    from "../components/SymbolMapPanel";
+import { OpenTradesTable }   from "../components/OpenTradesTable";
+import { TradeHistory }      from "../components/TradeHistory";
+import { AckLog }            from "../components/AckLog";
+import { HeartbeatTicker }   from "../components/HeartbeatTicker";
 
 export default function DashboardPage() {
   const {

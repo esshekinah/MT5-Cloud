@@ -1,7 +1,7 @@
 "use client";
-import { CopyFilters, FilterMeta } from "@/lib/useSocket";
-import { Card, CardHeader, CardTitle } from "@/components/ui/Card";
-import { cn } from "@/lib/utils";
+import { CopyFilters, FilterMeta } from "../lib/useSocket";
+import { Card, CardHeader, CardTitle } from "./ui/Card";
+import { cn } from "../lib/utils";
 
 interface Props {
   filters:    CopyFilters;
