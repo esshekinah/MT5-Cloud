@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env.local
+copytrade.log
+filters.json
+symbolMaps.json
+*.obj
+*.exp
+*.lib

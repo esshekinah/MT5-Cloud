@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: cloudcopytrade
+    runtime: node
+    region: oregon         # change to your preferred region
+    plan: free             # or starter / standard
+    rootDir: .             # run from Dashboard folder
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RENDER
+        value: "true"
+      - key: ENABLE_TCP
+        value: "false"     # TCP not available on Render; use WebSocket
+      - key: GROUP_TOKEN
+        generateValue: true   # Render generates a random secret
+      # PORT is set automatically by Render — do not set it here
